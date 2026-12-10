@@ -1,0 +1,50 @@
+        <!-- Projekt 4 -->
+        <div class="bg-slate-800/80 border border-slate-700/60 hover:border-sky-500/40 rounded-2xl overflow-hidden transition-all duration-200 flex flex-col justify-between group">
+          <div>
+            <img src="bilder/druck-4.jpg" alt="3D Druck Projekt 4" class="w-full h-48 object-cover">
+            <div class="p-5 space-y-2">
+                <h3 class="text-xl font-bold text-white mb-2">
+                    <a href="projekt-4.html" class="hover:text-sky-400 transition-colors flex items-center gap-2">
+                         Handyständer mit Kabelführung
+                    </a>
+                </h3>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Kompakter Schreibtischständer mit integrierter Führung für das USB-C-Ladekabel, damit nichts verrutscht oder abknickt.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projekt 5 -->
+        <div class="bg-slate-800/80 border border-slate-700/60 hover:border-sky-500/40 rounded-2xl overflow-hidden transition-all duration-200 flex flex-col justify-between group">
+          <div>
+            <img src="bilder/druck-5.jpg" alt="3D Druck Projekt 5" class="w-full h-48 object-cover">
+            <div class="p-5 space-y-2">
+                <h3 class="text-xl font-bold text-white mb-2">
+                    <a href="projekt-5.html" class="hover:text-sky-400 transition-colors flex items-center gap-2">
+                         Halterung für Sport-Equipment
+                    </a>
+                </h3>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Stabile Halterung zur Montage an der Heizung, um Zubehör platzsparend und griffbereit aufzubewahren.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projekt 6 -->
+        <div class="bg-slate-800/80 border border-slate-700/60 hover:border-sky-500/40 rounded-2xl overflow-hidden transition-all duration-200 flex flex-col justify-between group">
+          <div>
+            <img src="bilder/druck-6.jpg" alt="3D Druck Projekt 6" class="w-full h-48 object-cover">
+            <div class="p-5 space-y-2">
+                <h3 class="text-xl font-bold text-white mb-2">
+                    <a href="projekt-6.html" class="hover:text-sky-400 transition-colors flex items-center gap-2">
+                         Ersatz-Zaunhalterung
+                    </a>
+                </h3>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Passgenaues Ersatzteil als Alternative zu einem gebrochenen oder fehlenden Verbindungsstück am Zaun.
+              </p>
+            </div>
+          </div>
+        </div>
